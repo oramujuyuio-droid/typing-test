@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed Game</title>
+    <link rel="stylesheet" href="main.css" />
+</head>
+
+<body>
+
+    <div class="toggle-mode">🌙</div>
+
+    <div class="game">
+        <div class="container glass">
+            <h1 class="title">Typing Speed Test</h1>
+
+            <div class="settings glass">
+                <label>Choose Level:</label>
+                <select class="level-select">
+                    <option value="Easy">Easy</option>
+                    <option value="Normal" selected>Normal</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </div>
+
+            <div class="message glass">
+                Level: <span class="lvl"></span> —
+                Time: <span class="seconds"></span> sec
+            </div>
+
+            <div class="start glass">Start Game</div>
+
+            <div class="the-word animate"></div>
+
+            <input type="text" class="input glass" />
+
+            <div class="upcoming-words glass"></div>
+
+            <div class="control glass">
+                <div class="time">⏳ Time Left: <span></span></div>
+                <div class="score">🏆 Score: <span class="got">0</span> / <span class="total"></span></div>
+            </div>
+
+            <div class="xp-box glass">
+                Level: <span class="player-level">1</span> — XP: <span class="player-xp">0</span>
+            </div>
+
+            <div class="last-score glass">
+                Last Score: <span class="last-result">No Data</span>
+            </div>
+
+            <div class="finish"></div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
